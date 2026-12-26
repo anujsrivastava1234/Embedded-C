@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/anujsrivastava/Documents/Embedded-C/My_workspace/host/000TestProject",
+      "program": "/Users/anujsrivastava/Documents/Embedded-C/My_workspace/host/000TestProject/build/Debug/outDebug"
+    }
+  ]
+}
