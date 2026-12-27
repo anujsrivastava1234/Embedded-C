@@ -1,15 +1,51 @@
-22:56:04 **** Build of configuration Debug for project type_casting ****
+12:57:10 **** Build of configuration Debug for project floatPrice ****
 make all 
 Building file: ../main.c
 Invoking: GCC C Compiler
 gcc -O0 -g3 -Wall -c -fmessage-length=0 -MMD -MP -MF"main.d" -MT"main.o" -o "main.o" "../main.c"
 Finished building: ../main.c
  
-Building target: type_casting
+Building target: floatPrice
 Invoking: macOS C Linker
-gcc  -o "type_casting"  ./main.o   
-Finished building target: type_casting
+gcc  -o "floatPrice"  ./main.o   
+Finished building target: floatPrice
  
-22:56:25 **** Incremental Build of configuration Debug for project type_casting ****
+12:57:15 **** Incremental Build of configuration Debug for project floatPrice ****
 make all 
 make: Nothing to be done for `all'.
+12:57:45 **** Incremental Build of configuration Debug for project floatPrice ****
+make all 
+Building file: ../main.c
+Invoking: GCC C Compiler
+gcc -O0 -g3 -Wall -c -fmessage-length=0 -MMD -MP -MF"main.d" -MT"main.o" -o "main.o" "../main.c"
+Finished building: ../main.c
+ 
+Building target: floatPrice
+Invoking: macOS C Linker
+gcc  -o "floatPrice"  ./main.o   
+Finished building target: floatPrice
+ 
+12:58:28 **** Incremental Build of configuration Debug for project floatPrice ****
+make all 
+Building file: ../main.c
+Invoking: GCC C Compiler
+gcc -O0 -g3 -Wall -c -fmessage-length=0 -MMD -MP -MF"main.d" -MT"main.o" -o "main.o" "../main.c"
+Finished building: ../main.c
+ 
+Building target: floatPrice
+Invoking: macOS C Linker
+gcc  -o "floatPrice"  ./main.o   
+Finished building target: floatPrice
+ 
+12:58:51 **** Incremental Build of configuration Debug for project floatPrice ****
+make all 
+Building file: ../main.c
+Invoking: GCC C Compiler
+gcc -O0 -g3 -Wall -c -fmessage-length=0 -MMD -MP -MF"main.d" -MT"main.o" -o "main.o" "../main.c"
+Finished building: ../main.c
+ 
+Building target: floatPrice
+Invoking: macOS C Linker
+gcc  -o "floatPrice"  ./main.o   
+Finished building target: floatPrice
+ 

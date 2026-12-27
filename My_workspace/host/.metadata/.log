@@ -905,3 +905,6 @@ Command-line arguments:  -os macosx -ws cocoa -arch aarch64 -keyring /Users/anuj
 
 !ENTRY org.eclipse.cdt.core 1 0 2026-12-26 22:52:41.491
 !MESSAGE Indexed 'type_casting' (0 sources, 0 headers) in 0 sec: 0 declarations; 0 references; 0 unresolved inclusions; 0 syntax errors; 0 unresolved names (0%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-12-27 12:56:02.695
+!MESSAGE Indexed 'floatPrice' (0 sources, 0 headers) in 0 sec: 0 declarations; 0 references; 0 unresolved inclusions; 0 syntax errors; 0 unresolved names (0%)
